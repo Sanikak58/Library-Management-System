@@ -1,0 +1,16 @@
+# Runtime uploads
+/card/assets/uploads/*
+!/card/assets/uploads/.gitkeep
+/qr/card/assets/uploads/*
+!/qr/card/assets/uploads/.gitkeep
+/qr/I/uploads/*
+!/qr/I/uploads/.gitkeep
+!/qr/I/uploads/background.jpg
+/qr/uploads/*
+!/qr/uploads/.gitkeep
+
+# Local environment and generated files
+.env
+.env.*
+!.env.example
+*.log
