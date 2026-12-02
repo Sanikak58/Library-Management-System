@@ -153,3 +153,20 @@ GitHub: [Sanikak58](https://github.com/Sanikak58)
 This project was developed as a web-based Library Management System using PHP and MySQL.
 
 For setup and development, refer to the instructions provided above.
+
+
+## 📸 Project Screenshots
+
+### 1. Login Page
+![Login Page](screenshots/login.png)
+
+### 2. Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### 3. Book Management
+![Book Management](screenshots/book-management.png)
+
+### 5. QR Attendance
+![QR Attendance](screenshots/qr-attendance.png)
+
+
