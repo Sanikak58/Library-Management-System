@@ -1,35 +1,155 @@
-# Library Management System
+# 📚 Library Management System
 
-A PHP and MySQL library management project with circulation, QR attendance, library-card generation, and image-upload pages.
+A web-based Library Management System developed using **PHP, MySQL, HTML, CSS, and JavaScript** to support library operations, book circulation, QR attendance, library card generation, and image uploads.
 
-## Requirements
+## 📌 Project Overview
 
-- XAMPP (Apache, MySQL/MariaDB, and PHP with `mysqli` enabled)
-- PHP 8.2 has been used to check the project
+The Library Management System is designed to help manage library-related activities through a web application. It includes separate sections for administration, students, staff, and librarians.
 
-## Local setup
+The project also includes QR-based attendance functionality, library card generation, and image-upload features.
 
-1. Copy or clone the project into XAMPP's `htdocs` directory, for example `C:\xampp\htdocs\LMS`.
-2. Start Apache and MySQL from the XAMPP Control Panel.
-3. Import these SQL files in phpMyAdmin, in any order. Each file creates its database:
+## ✨ Key Features
+
+- **Admin Management:** Administrative pages for managing library operations.
+- **Book Management:** Book-related operations and stock management.
+- **Book Circulation:** Book issue, return, and renewal functionality.
+- **Student Management:** Student-related management pages.
+- **Staff Management:** Staff-related management pages.
+- **QR Attendance:** QR-code-based attendance functionality.
+- **Library Card Generation:** Library card creation functionality.
+- **Image Upload:** Image-upload functionality.
+- **Database Management:** MySQL database integration.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| PHP | Backend development |
+| MySQL / MariaDB | Database management |
+| HTML5 | Page structure |
+| CSS3 | Styling |
+| JavaScript | Frontend functionality |
+| Bootstrap | UI components |
+| XAMPP | Local development environment |
+
+## 📂 Project Structure
+
+```text
+Library-Management-System/
+│
+├── admin/          # Admin module
+├── student/        # Student module
+├── staff/          # Staff module
+├── librarian/      # Librarian module
+├── card/           # Library card functionality
+├── qr/             # QR-related functionality
+├── databases/      # SQL database files
+├── css/            # Stylesheets
+├── images/         # Image resources
+├── Private/        # Additional PHP files
+│
+├── index.php       # Main entry point
+├── dbconn.php      # Database connection
+├── README.md
+└── .gitignore
+```
+
+## ⚙️ Requirements
+
+Before running the project, install:
+
+- XAMPP
+- Apache server
+- MySQL or MariaDB
+- PHP with `mysqli` extension
+- A web browser
+
+The project README specifies PHP 8.2 as the version used to check the project.
+
+## 🚀 Installation and Setup
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Sanikak58/Library-Management-System.git
+```
+
+### Step 2: Move the Project
+
+Copy the project folder into your XAMPP `htdocs` directory.
+
+Example:
+
+```text
+C:\xampp\htdocs\LMS
+```
+
+### Step 3: Start XAMPP
+
+1. Open XAMPP Control Panel.
+2. Start Apache.
+3. Start MySQL.
+
+### Step 4: Import the Databases
+
+1. Open `http://localhost/phpmyadmin/`.
+2. Import the following SQL files:
+
    - `databases/LMS.sql`
    - `databases/qrcodedb.sql`
    - `databases/id_card.sql`
-4. If your MySQL username or password differs from the XAMPP defaults, update the connection settings in `dbconn.php`, `qr/db_conn.php`, `qr/I/db_conn.php`, `card/dbconn.php`, `card/config.php`, and `qr/card/config.php`.
-5. Open [http://localhost/LMS/](http://localhost/LMS/) in your browser.
 
-The database imports intentionally contain no user, student, attendance, or card records. To create the first administrator, replace the example values below with your own local details and run this query in phpMyAdmin:
+Each SQL file creates its respective database.
 
-```sql
-INSERT INTO `lms`.`user`
-    (`RollNo`, `Name`, `Type`, `Category`, `Department`, `EmailId`, `MobNo`, `Password`)
-VALUES
-    ('admin', 'Library Administrator', 'Admin', 'admin', 'Administration',
-     'admin@example.invalid', 0, 'REPLACE_WITH_A_LOCAL_PASSWORD');
+### Step 5: Configure Database Connections
+
+Check and configure the database connection settings in:
+
+- `dbconn.php`
+- `qr/db_conn.php`
+- `qr/I/db_conn.php`
+- `card/dbconn.php`
+- `card/config.php`
+- `qr/card/config.php`
+
+Use the credentials configured in your local MySQL environment.
+
+### Step 6: Run the Application
+
+Open your browser and visit:
+
+```text
+http://localhost/LMS/
 ```
 
-This is a legacy project and stores passwords as plain text. Use only for local development; do not reuse real passwords or expose the application to the public internet.
+## 🗄️ Database Information
 
-## Uploads
+The project uses three databases:
 
-Uploaded images are runtime data and are not included in the repository. The application needs write access to its upload directories, including `card/assets/uploads/`, `qr/card/assets/uploads/`, `qr/I/uploads/`, and `qr/uploads/`.
+- `lms`
+- `qrcodedb`
+- `id_card`
+
+The included SQL exports contain database structures without actual student, user, attendance, or card records.
+
+Refer to the database files for the table definitions.
+
+## 🔐 Security Notes
+
+- The application uses legacy password storage and stores passwords as plain text.
+- Use this project only in a local development environment unless its authentication and security mechanisms have been upgraded.
+- Never use real passwords or expose sensitive credentials.
+- Configure database credentials securely before deployment.
+- Do not upload real user or student information.
+
+## 👨‍💻 Developer
+
+**Sanika Kadvekar**
+
+GitHub: [Sanikak58](https://github.com/Sanikak58)
+
+## 📄 Project Information
+
+This project was developed as a web-based Library Management System using PHP and MySQL.
+
+For setup and development, refer to the instructions provided above.
